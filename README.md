@@ -3,7 +3,8 @@
 
 ㅤㅤ<img width="220" height="220" alt="princezam-lifesteal" src="https://github.com/user-attachments/assets/aa0d7485-4e82-426f-83fe-abdfed1b2357" />
 
-<img width="101" height="57" alt="tumblr_f98545c1b984fd51e6e9d5d81cd4fb9f_b1701d29_250" src="https://github.com/user-attachments/assets/52d66448-610a-4451-98d3-986c9eddd176" />
+<img width="101" height="57" alt="tumblr_f98545c1b984fd51e6e9d5d81cd4fb9f_b1701d29_250" src="https://github.com/user-attachments/assets/52d66448-610a-4451-98d3-986c9eddd176" /> <img width="640" height="358" alt="panty-and-stocking-stocking" src="https://github.com/user-attachments/assets/3e8b5e5b-8d09-448f-8ebc-ed1b7f6c6a59" />
+
 
 <img width="150" height="20" alt="tumblr_inline_paqwsxhHZC1sgdnm9_540" src="https://github.com/user-attachments/assets/575fc213-2b7c-4535-b252-97be8635e631" />
 <img width="150" height="20" alt="tumblr_inline_paqwsiY9ZF1sgdnm9_540" src="https://github.com/user-attachments/assets/f713e35e-d615-479a-9792-17c402210540" />
