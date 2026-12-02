@@ -1,5 +1,5 @@
 
-ㅤMAIN FD's : Unstablesmp , Reverse1999 , Parasite in love , STEINS;GATE , Needy streamer overload , Class of '09 , OMORI nd so more.....
+ㅤMAIN FD's : Unstablesmp , Reverse1999 , Parasite in love , STEINS;GATE , Needy streamer overload , DELTARUNE , Class of '09 , OMORI nd so more.....
 
 
 
