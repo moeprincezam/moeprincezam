@@ -1,5 +1,5 @@
 
-
+follow main ok im watching u.
 
 <p align="center">
 <img width="220" height="166" alt="princezm-princezam" src="https://github.com/user-attachments/assets/e625e628-8961-4934-8602-c1cec3262286" /><br>
